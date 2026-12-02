@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Jatin 👋
 
-<!--
-**Jatin151647/Jatin151647** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+First-year BCA student at Lovely Professional University (LPU), content creator, and aspiring software developer.
 
-Here are some ideas to get you started:
+<p>
+  <img src="https://img.shields.io/badge/BCA-Year%201-2563EB?style=flat-square" alt="First-year BCA student" />
+  <img src="https://img.shields.io/badge/Content-Creator-7C3AED?style=flat-square" alt="Content creator" />
+  <img src="https://img.shields.io/badge/Learning-C-0F766E?style=flat-square" alt="Learning C" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About me
+
+- 🎓 Studying BCA at Lovely Professional University.
+- 🎬 Creating and sharing content.
+- 💻 Learning C and building programming fundamentals as I work toward software development.
+
+### What I'm working on
+
+Practicing problem solving and adding coursework and small projects here as I learn.
